@@ -2,9 +2,9 @@
 
 2nd Year IT student and backend developer. I design relational databases, build REST APIs, and develop automation tools.
 
-**What I Do:** Building scalable backend systems and relational database architectures.
+**What I Do:** Building scalable backend systems, relational database architectures, and custom automation systems.
 
-**Currently Exploring:** Full-stack web development, system design, and data structures.
+**Currently Exploring:** Full-stack web development, workflow automation, system design, and data structures.
 
 ### Tech Stack
 
@@ -44,4 +44,4 @@
 </table>
 
 ### Contact
-* **Email:** vonbas26@gmail.com
+- **Email:** vonbas26@gmail.com
